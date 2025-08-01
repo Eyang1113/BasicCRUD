@@ -8,7 +8,7 @@
 </head>
 <body>
     @auth
-        <p>Congrats you are logged in.</p>
+        <p>Congrats you are logged in. Welcome.</p>
         <div border-style="solid" style="border: 1px solid black; padding: 20px; margin: 20px;">
             <form action="/create-post" method="POST">
                 @csrf
